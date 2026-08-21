@@ -19,6 +19,6 @@ Based on the data insights, immediate parameter updates to the automated credit 
 *   Implement a **Hard Reject** rule for applications falling into DTI Category 4.
 *   Mandate stricter collateral requirements or lower *Loan-to-Value* (LTV) ratios specifically for *Small Business* applications.
 
-## 📂 Repository Contents
+## Repository Contents
 *   `credit_risk_query.sql`: DDL script, data manipulation, and feature engineering logic.
 *   `Dashboard_Screenshot.png`: Screenshot of the final Tableau visualization.
