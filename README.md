@@ -6,7 +6,7 @@ This portfolio is crafted to demonstrate my capability as a **Data Analyst**, fo
 ## About Me
 I am an analytical professional with a solid foundation in consumer finance and public sector administration. My operational experience ranges from handling credit administration and performance metrics at a major multifinance company to managing HR and documentation tasks at the provincial level. 
 
-Currently, my core focus is on credit risk modeling, capital markets evaluation, and financial analytics. I am deeply interested in exploring data-driven solutions to expand financial inclusion, particularly adapting credit scoring frameworks for the agricultural sector. I am actively preparing to pursue a Master of Finance at the University of Melbourne or UNSW to further bridge the gap between operational finance and advanced statistical analytics.
+Currently, my core focus is on credit risk modeling, capital markets evaluation, and financial analytics. I am deeply interested in exploring data-driven solutions to expand financial inclusion, particularly adapting credit scoring frameworks.
 
 ## Skills & Tools
 *   **Analytics & Query:** SQL (DBeaver), Relational Databases
