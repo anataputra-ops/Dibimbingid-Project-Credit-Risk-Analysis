@@ -12,7 +12,7 @@ To further sharpen my analytical capabilities and transition fully into a data-c
 
 ## Skills & Tools
 *   **Analytics & Query:** SQL (DBeaver), Relational Databases
-*   **Data Visualization:** Tableau, Interactive Dashboarding
+*   **Data Visualization & Design:** Tableau, Canva, Interactive Dashboarding
 *   **Data Processing:** Data Cleaning, Feature Engineering, Outlier Handling
 *   **Domain Knowledge:** Credit Risk Management, Financial Loss Calculation, Business Storytelling
 
