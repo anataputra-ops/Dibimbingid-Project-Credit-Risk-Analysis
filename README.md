@@ -1,27 +1,24 @@
-# Dibimbingid-Project-Credit-Risk-Analysis
-This project was completed as an assignment for diBimbingid. For this project, I evaluated the parameters of an automated credit approval system using SQL and Tableau.
-
 # Credit Risk Portfolio & Default Mitigation
 
 ## 📌 Project Overview
-Proyek ini bertujuan mengevaluasi parameter *decision engine* otomatis pada portofolio kredit konsumen. Dari total eksposur sebesar $3.43 Miliar, ditemukan bahwa tingkat kerugian finansial (*Financial Loss Rate*) mencapai 19.20%, melampaui rasio akun gagal bayar (*Account Default Rate*) di angka 17.89%. Proyek ini mengidentifikasi titik kebocoran margin dan merekomendasikan pembaruan parameter persetujuan otomatis guna memitigasi kerugian.
+This project evaluates the automated decision engine parameters within a consumer credit portfolio. Out of a total exposure of $3.43 Billion, the analysis revealed that the Financial Loss Rate reached 19.20%, outpacing the Account Default Rate of 17.89%. This project identifies critical margin leakage points and recommends data-driven updates to the automated approval parameters to mitigate future financial losses.
 
-**📊 [LIHAT DASHBOARD INTERAKTIF DI TABLEAU PUBLIC](Masukkan_Link_Tableau_Public_Anda_Di_Sini)**
+**📊 [VIEW THE INTERACTIVE DASHBOARD ON TABLEAU PUBLIC](https://public.tableau.com/views/Book1_17872967678810/CREDITRISKANALYSISLC?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
 ## 🛠️ Tools Used
-*   **SQL (DBeaver):** Data cleaning, feature engineering (pengkategorian DTI & stabilitas masa kerja), dan agregasi data.
-*   **Tableau:** Visualisasi data tingkat lanjut, formulasi metrik finansial dinamis, dan penyusunan narasi *Pyramid Principle*.
+*   **SQL (DBeaver):** Data cleaning, feature engineering (DTI & employment stability categorization), and data aggregation.
+*   **Tableau:** Advanced data visualization, dynamic financial metric formulation, and narrative structuring using the Pyramid Principle.
 
 ## 🔑 Key Findings
-1. **Beban Hutang Mendominasi Risiko:** Kategori DTI > 35 ('Berisiko Tinggi') mencatat tingkat gagal bayar ekstrem sebesar **30.45%**.
-2. **Intensi Pembiayaan Berisiko:** Pengajuan kredit dengan tujuan *Small Business* menelan kerugian terburuk dengan tingkat gagal bayar mencapai **28.89%**.
-3. **Penyangga Stabilitas Fundamental:** Nasabah menengah (masa kerja 2-5 tahun) memiliki risiko terendah (17.32%). Anomali justru ditemukan pada pegawai paling senior (>5 tahun) yang menyentuh angka 18.16%, mengindikasikan pengambilan eksposur limit yang terlalu besar pada segmen tersebut.
+1. **Debt Burden Dominates Risk:** The High-Risk DTI category (> 35) recorded a severe default rate of **30.45%**.
+2. **High-Risk Loan Intents:** Credit applications aimed at *Small Business* funding suffered the highest failure rate, reaching **28.89%**.
+3. **Foundational Stability Buffer:** Mid-level tenured borrowers (2-5 years) exhibited the lowest baseline risk (17.32%). Conversely, an anomaly was found among the most tenured segment (>5 years) with an 18.16% default rate, indicating that excessive loan exposure limits were likely granted to this group.
 
 ## 🎯 Strategic Action Plan
-Berdasarkan wawasan data, direkomendasikan pembaruan parameter instan pada mesin *credit scoring*:
-*   Terapkan aturan penolakan mutlak (*Hard Reject*) untuk aplikasi dengan DTI Kategori 4.
-*   Wajibkan agunan tambahan atau syarat *Loan-to-Value* (LTV) yang lebih ketat khusus untuk aplikasi *Small Business*.
+Based on the data insights, immediate parameter updates to the automated credit scoring engine are recommended:
+*   Implement a **Hard Reject** rule for applications falling into DTI Category 4.
+*   Mandate stricter collateral requirements or lower *Loan-to-Value* (LTV) ratios specifically for *Small Business* applications.
 
 ## 📂 Repository Contents
-*   `credit_risk_query.sql`: Skrip DDL, manipulasi data, dan rekayasa fitur (*feature engineering*).
-*   `Dashboard_Screenshot.png`: Tangkapan layar visualisasi Tableau.
+*   `credit_risk_query.sql`: DDL script, data manipulation, and feature engineering logic.
+*   `Dashboard_Screenshot.png`: Screenshot of the final Tableau visualization.
