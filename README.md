@@ -1,5 +1,3 @@
-# Credit Risk Portfolio & Default Mitigation
-
 # Data Analytics Portfolio: Credit Risk & Default Mitigation
 
 ## Portfolio Objective & Mindset
