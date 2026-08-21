@@ -1,7 +1,34 @@
 # Credit Risk Portfolio & Default Mitigation
 
+# Data Analytics Portfolio: Credit Risk & Default Mitigation
+
+## Portfolio Objective & Mindset
+This portfolio is crafted to demonstrate my capability as a **Data Analyst**, focusing on transforming raw financial data into strategic business decisions. My objective is to showcase how automated, data-driven parameters can effectively replace traditional administrative workflows in credit analysis. The chosen project, "Credit Risk & Default Mitigation," perfectly aligns with this goal by highlighting my ability to identify margin leakages and formulate instant risk mitigation strategies without relying on manual reviews.
+
+## About Me
+I am an analytical professional with a solid foundation in consumer finance and public sector administration. My operational experience ranges from handling credit administration and performance metrics at a major multifinance company to managing HR and documentation tasks at the provincial level. 
+
+Currently, my core focus is on credit risk modeling, capital markets evaluation, and financial analytics. I am deeply interested in exploring data-driven solutions to expand financial inclusion, particularly adapting credit scoring frameworks for the agricultural sector. I am actively preparing to pursue a Master of Finance at the University of Melbourne or UNSW to further bridge the gap between operational finance and advanced statistical analytics.
+
+## Skills & Tools
+*   **Analytics & Query:** SQL (DBeaver), Relational Databases
+*   **Data Visualization:** Tableau, Interactive Dashboarding
+*   **Data Processing:** Data Cleaning, Feature Engineering, Outlier Handling
+*   **Domain Knowledge:** Credit Risk Management, Financial Loss Calculation, Business Storytelling
+
+---
+
 ## Project Overview
 This project evaluates the automated decision engine parameters within a consumer credit portfolio. Out of a total exposure of $3.43 Billion, the analysis revealed that the Financial Loss Rate reached 19.20%, outpacing the Account Default Rate of 17.89%. This project identifies critical margin leakage points and recommends data-driven updates to the automated approval parameters to mitigate future financial losses.
+
+## Data Understanding & Preparation (SQL)
+Before visualizing the insights, the raw consumer loan dataset required rigorous cleaning and preparation using SQL to ensure the integrity of the analysis:
+1.  **Target Variable Isolation:** Filtered the `loan_status` column to include only conclusive data ('Fully Paid' and 'Charged Off'). Active/current loans were excluded to prevent bias in the final default rate calculation.
+2.  **Outlier & Null Handling:** Excluded extreme anomalies (e.g., annual income > $5,000,000) and ensured all Debt-to-Income (DTI) values fell within a logical 0-100% threshold. Handled missing values in employment length by classifying them safely as 'Unknown' rather than deleting the rows.
+3.  **Feature Engineering for Automation:** 
+    *   Utilized SQL `CASE WHEN` statements to transform continuous DTI numbers into 4 categorical risk tiers. 
+    *   Grouped fragmented employment length texts into 3 concise stability levels. 
+    *   This logic acts as the foundation for the automated decision engine, instantly categorizing borrower risk profiles without manual administrative intervention.
 
 **[VIEW THE INTERACTIVE DASHBOARD ON TABLEAU PUBLIC](https://public.tableau.com/views/Book1_17872967678810/CREDITRISKANALYSISLC?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
