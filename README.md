@@ -4,9 +4,11 @@
 This portfolio is crafted to demonstrate my capability as a **Data Analyst**, focusing on transforming raw financial data into strategic business decisions. My objective is to showcase how automated, data-driven parameters can effectively replace traditional administrative workflows in credit analysis. The chosen project, "Credit Risk & Default Mitigation," perfectly aligns with this goal by highlighting my ability to identify margin leakages and formulate instant risk mitigation strategies without relying on manual reviews.
 
 ## About Me
-I am an analytical professional with a solid foundation in consumer finance and public sector administration. My operational experience ranges from handling credit administration and performance metrics at a major multifinance company to managing HR and documentation tasks at the provincial level. 
+I am an analytical professional with a solid foundation in administration and business operations. My career began in the multifinance industry, where I worked as a Credit Administration and Customer Service Officer. In this role, I gained hands-on experience in managing loan documentation, analyzing customer profiles, and streamlining daily operational workflows.
 
-Currently, my core focus is on credit risk modeling, capital markets evaluation, and financial analytics. I am deeply interested in exploring data-driven solutions to expand financial inclusion, particularly adapting credit scoring frameworks.
+My passion for data-driven processes was sparked during my tenure at a provincial government agency in Central Sulawesi. While specifically tasked with managing and organizing complex employee and HR data for the department, I realized the critical importance of accurate, structured data in improving organizational efficiency and decision-making.
+
+To further sharpen my analytical capabilities and transition fully into a data-centric role, I am currently enrolled in the Data Analyst Bootcamp at Dibimbing. My ultimate goal is to bridge my practical operational background with advanced data analysis techniques to solve real business challenges.
 
 ## Skills & Tools
 *   **Analytics & Query:** SQL (DBeaver), Relational Databases
