@@ -35,6 +35,7 @@ Before visualizing the insights, the raw consumer loan dataset required rigorous
 ## Tools Used
 *   **SQL (DBeaver):** Data cleaning, feature engineering (DTI & employment stability categorization), and data aggregation.
 *   **Tableau:** Advanced data visualization, dynamic financial metric formulation, and narrative structuring using the Pyramid Principle.
+*   **Canva** Template narrative visualization.
 
 ## Key Findings
 1. **Debt Burden Dominates Risk:** The High-Risk DTI category (> 35) recorded a severe default rate of **30.45%**.
